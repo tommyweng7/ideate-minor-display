@@ -1,0 +1,11 @@
+# Local/editor/build artifacts
+.DS_Store
+.vscode/
+.idea/
+build/
+*.hex
+*.elf
+*.map
+*.o
+*.a
+*.log

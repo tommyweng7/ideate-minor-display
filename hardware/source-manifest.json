@@ -1,0 +1,125 @@
+{
+  "retrieved": "2026-11-27",
+  "files": [
+    {
+      "path": "hardware/laser-cut-tests/MINOR_pocket_top.DXF",
+      "source": "https://drive.google.com/file/d/1WNKspow3x0wjIwVG6lCgVeOyosHJtnP6/view?usp=drivesdk",
+      "size_bytes": 28893,
+      "sha256": "78adf52efa6d63d55b53a8dd5c4dcacdb3c57378f45ecc640b2d4663ee3a627c"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_Pocketside.DXF",
+      "source": "https://drive.google.com/file/d/1VXGj3wQSkZ-L2TRP34P449yzS034AmTT/view?usp=drivesdk",
+      "size_bytes": 36443,
+      "sha256": "4dca79aef4b22a49b65a3a623562b4169e3feb7cde4e852ed4d3baa328ce8bac"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_Pocketbottom.DXF",
+      "source": "https://drive.google.com/file/d/1xMR25QQnU0NcGK5R8iYfaF0STolem--n/view?usp=drivesdk",
+      "size_bytes": 24985,
+      "sha256": "6af7102166495cae24c10cdcca187f0eda0ec7f1b5d9b1a2f8340c5ce91b7c83"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_SIDE.DXF",
+      "source": "https://drive.google.com/file/d/1gH9OCM_HkB6uIIiIGr-Sm4uyRa-1zW-I/view?usp=drivesdk",
+      "size_bytes": 33122,
+      "sha256": "c546133356a61728428c0aae0a32b5c04c0bb88146656b0389e290c74f69e8a1"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_BASE_SIDE_6.DXF",
+      "source": "https://drive.google.com/file/d/1BsL9t0hjRSAX9ZOvN0AZwCr_T8_6tyfE/view?usp=drivesdk",
+      "size_bytes": 26869,
+      "sha256": "ec1feeb7594398dbac80ff69b0383316ccc2e2bc5c52cd554d994d26a1726b0d"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR-divider-3.DXF",
+      "source": "https://drive.google.com/file/d/1OpYLvZEl6hIxEU9IFhuDHnzlPRpc1UU4/view?usp=drivesdk",
+      "size_bytes": 26867,
+      "sha256": "d583625d922450770f7b5c770ca921485585812d6c77f65ffe0a50fad8568d11"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR-BASEbottom-6.DXF",
+      "source": "https://drive.google.com/file/d/17vJOQ9jsaCssYNuf7zGOwR3r5dwy3wy2/view?usp=drivesdk",
+      "size_bytes": 38573,
+      "sha256": "6bcef8aa069ab288b7ba5c5c92aef8caabe892e5237f6416d63e1b0317615639"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_BASE_back_6.DXF",
+      "source": "https://drive.google.com/file/d/1fFKfc8yTakFbWOWur5twKTlVH8y4U-iJ/view?usp=drivesdk",
+      "size_bytes": 37810,
+      "sha256": "6f37ed421e4719ed9e19f6e2e3ce444cd528ff2dc7f00fe5f22013fb286772eb"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_BASE_6.DXF",
+      "source": "https://drive.google.com/file/d/1aajxovqLr0uhVSr4dnXcH8kbkB1-BscF/view?usp=drivesdk",
+      "size_bytes": 49580,
+      "sha256": "235beb12c7824813067548a700a574797c49f5ff812e50523d0d4812d3a70eae"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_Pocketback.DXF",
+      "source": "https://drive.google.com/file/d/1SHHE3OuM9kHPNAQW5H2DgR2pveEq1L-O/view?usp=drivesdk",
+      "size_bytes": 37266,
+      "sha256": "312912f068617fdd3a52e848b20040fb87f50fc9a3153f4e47ab2c7c33af64e5"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_ARC.DXF",
+      "source": "https://drive.google.com/file/d/1z6se-R9qJX6ZDmPWaQQM5BuSJutad8PL/view?usp=drivesdk",
+      "size_bytes": 22669,
+      "sha256": "27545cdaa9d36cb99064ae37a1955194a4ab81d85750e97d2696ea1cf3db4e34"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_BACK.DXF",
+      "source": "https://drive.google.com/file/d/1JHJM10DCfsS2xYTiyLeWTB3vYwPJCPEq/view?usp=drivesdk",
+      "size_bytes": 42812,
+      "sha256": "228da80e33554f97841c9dd11207c9d49c87174d219bc55a77f37f8287ce202e"
+    },
+    {
+      "path": "hardware/laser-cut-tests/trial.DXF",
+      "source": "https://drive.google.com/file/d/1D2DgJfY2-5D6jB6c2_s-opd8QFTe2ZXP/view?usp=drivesdk",
+      "size_bytes": 271076,
+      "sha256": "b06404de2d674f597e1cec461cdc8bdfa77863217d83d2611812a02461b925fe"
+    },
+    {
+      "path": "hardware/laser-cut-tests/MINOR_FRONT.DXF",
+      "source": "https://drive.google.com/file/d/15zqORIvcHUl5QIuFwJ6vFDXBQ4X1ipPJ/view?usp=drivesdk",
+      "size_bytes": 274721,
+      "sha256": "5a13919792542a8b0fe0c5fc63c8be87ad7899f3468ca8be612592a7fe9c0d1c"
+    },
+    {
+      "path": "hardware/laser-cut-tests/acrylic_pocket test_back.DXF",
+      "source": "https://drive.google.com/file/d/1ewx5Cl7ltDjog55k_dB-Hw7fReBo42OQ/view?usp=drivesdk",
+      "size_bytes": 24622,
+      "sha256": "262de00e734fd0bcb8ec561c47244078369d9324cc50d3ffd117f76145604af3"
+    },
+    {
+      "path": "hardware/laser-cut-tests/acrylic_pocket-test_bottom.DXF",
+      "source": "https://drive.google.com/file/d/16h4X4XdQcDhADkdo_2iG8ctiHwSXUBtW/view?usp=drivesdk",
+      "size_bytes": 31452,
+      "sha256": "fa72a174d46408f88f75eae1e734b77dee60dc186aa1078ef51fcfa5f0bd771f"
+    },
+    {
+      "path": "hardware/laser-cut-tests/acrylic_pocket_test_side.DXF",
+      "source": "https://drive.google.com/file/d/1NFHiQJQkg6n5rt0QvbchzsKid_bCgtxu/view?usp=drivesdk",
+      "size_bytes": 28149,
+      "sha256": "84cd7485f0cc7513e099b66e912de7507b9e56a9022c609897c69bd57235dba3"
+    },
+    {
+      "path": "hardware/laser-cut-tests/acrylic_pocket test- top.DXF",
+      "source": "https://drive.google.com/file/d/1u-lDgPDLE6ORbGHkmz-T8HjYSWRfLxfe/view?usp=drivesdk",
+      "size_bytes": 24445,
+      "sha256": "7ffc68765f36273286c2fffc0a531c8d8a5dc259d3667cc14cb4ee9cb7e6615f"
+    },
+    {
+      "path": "hardware/scotty/original-dxf-archive.zip",
+      "source": "https://drive.google.com/file/d/1Wtu5K6AhrSXHONj_Oe3ix21g6rKB4uM5/view",
+      "size_bytes": 173145,
+      "sha256": "c12cd3b518f8f05560cd18856e7fc4fd44f680372a1a5396380e7ec9d3ec2e54"
+    },
+    {
+      "path": "hardware/scotty/Scotty_Lasercut.SLDPRT",
+      "source": "https://drive.google.com/file/d/15epn_5hPrCgnBD8OUxa2h8LGl6Ui_0n5/view",
+      "size_bytes": 10873974,
+      "sha256": "786d128d5545cce9076e177448819f59e09ca1753b4a2f9c72fbe441e884c114"
+    }
+  ]
+}

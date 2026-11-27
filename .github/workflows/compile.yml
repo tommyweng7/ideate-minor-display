@@ -1,0 +1,19 @@
+name: Compile Arduino Sketches
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.5.1'
+      - name: Install pinned core and libraries
+        run: ./scripts/setup.sh
+      - name: Compile Mega and Uno sketches
+        run: ./scripts/compile.sh

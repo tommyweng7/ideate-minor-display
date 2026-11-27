@@ -1,0 +1,9 @@
+* text=auto
+*.ino text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.DXF -text
+*.SLDPRT binary
+*.zip binary
+*.jpg binary
+*.mp4 binary
